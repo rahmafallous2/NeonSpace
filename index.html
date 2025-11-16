@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neonspace - Express Your Identity in Neon</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jockey+One&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="#">
+                <img src="assets/header/logo.png" alt="Neonspace Logo" height="50">
+                <span>Neonspace.lb</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a id="active" class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#customize">Customize</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="cart"><img src="assets/header/icons8-cart-64.png" alt="cart"></button>
+                <button class="icon-btn" aria-label="account"><img src="assets/header/icons8-person-64 .png" alt="account"></button>
+                <button class="icon-btn" aria-label="search"><img src="assets/header/icons8-search-48.png" alt="search"></button>
+                <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">EXPRESS<br>YOUR IDENTITY,<br>IN NEON</h1>
+            <button class="btn btn-hero">Explore</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div>
+                    <img src="assets/header/logo.png" alt="Logo" height="50">
+                    <span>ABOUT US</span>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-heading">WHEN WORDS WEREN'T ENOUGH,<br>LIGHT WAS</h2>
+                    <p class="section-text">Our craft lives where design meets meaning. Every sign is built not only to feel personal but also to be a reflection of the person or brand behind it. Room that misses a distinct character, a business that needs a voice, or one moment that needs permanence, our business shapes light into something you can feel to be a statement that lives on your wall and within your spirit.</p>
+                    <button class="btn btn-outline-light btn-about">Our Story</button>
+                </div>
+                  <div class="col-lg-6">
+                    <img src="assets/aboutus.png" alt="Neon Portrait" class="img-fluid neon-portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neon Icons Banner -->
+    <section class="neon-banner">
+        <div class="neon-pattern-bg">
+            <span class="pattern-text">NEONSPACE</span>
+            <span class="pattern-text">NEONSPACE</span>
+            <span class="pattern-text">NEONSPACE</span>
+        </div>
+        <div class="neon-icons-row">
+            <img src="assets/planet.png" alt="Neon Lips" class="neon-icon">
+            <img src="assets/plane.png" alt="Neon Skull" class="neon-icon">
+            <img src="assets/guitar.png" alt="Neon Flame" class="neon-icon">
+            <img src="assets/fire.png" alt="Neon Moon" class="neon-icon">
+            <img src="assets/snake.png" alt="Neon Star" class="neon-icon">
+            <img src="assets/sky.png" alt="Neon Heart" class="neon-icon">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div>
+                <img src="assets/header/logo.png" alt="Logo" height="50">
+                <span>Products</span>
+                <h2 class="section-heading">EXPLORE<br>OUR BEST SELERS<br></h2>
+            </div>
+            <div>
+                <p class="section-text">Our craft lives where design meets meaning. Every sign is built not only to feel personal but also to be a reflection of the person or brand behind it. Room that misses a distinct character. don't miss our variety of signs and make them yours right now.</p>
+            </div>
+               
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-icon-wrapper">
+                            <img src="assets/snake.png" alt="Flame" class="product-icon">
+                        </div>
+                        <h3 class="product-title">FLAME</h3>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-icon-wrapper">
+                            <img src="assets/skull.png" alt="Dripping Skull" class="product-icon">
+                        </div>
+                        <h3 class="product-title">DRIPPING SKULL</h3>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-icon-wrapper">
+                            <img src="assets/fire.png" alt="Fire Ball" class="product-icon">
+                        </div>
+                        <h3 class="product-title">FIRE BALL</h3>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-icon-wrapper">
+                            <img src="assets/moon.png" alt="Half Moon" class="product-icon">
+                        </div>
+                        <h3 class="product-title">HALF MOON</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection-section">
+        <div class="decorative-dots"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="collection-image-wrapper">
+                        <img src="assets/1-83.webp" alt="Neon Collection" class="img-fluid collection-image">
+                        <img src="assets/1-78.svg" alt="Decorative Icon" class="decorative-icon">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="collection-content">
+                        <div class="categories-label">
+                            <img src="assets/1-68.svg" alt="Icon" class="label-icon">
+                            <span>Categories</span>
+                        </div>
+                        <h2 class="collection-heading">DISCOVER OUR COLLECTION<br>FOR EVERY VIBE</h2>
+                        <ul class="collection-list">
+                            <li>CONCERT</li>
+                            <li>BIRTHDAY</li>
+                            <li>LOUNGE</li>
+                            <li>GYMNASIUM</li>
+                            <li>WEDDING</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customize Section -->
+    <section class="customize-section">
+        <div class="decorative-dots"></div>
+        <div class="container text-center">
+            <h2 class="customize-heading">CREATE YOUR<br><span class="script-text">Own</span> GLOW</h2>
+            <div class="customize-image-wrapper">
+                <img src="assets/1-57.webp" alt="Custom Neon" class="img-fluid customize-image">
+            </div>
+            <button class="btn btn-customize">
+                <img src="assets/1-61.svg" alt="Icon" class="btn-icon">
+                Customize
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div>
+            <h1>NEON SPACE</h1>
+
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Shop</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Shop All</a></li>
+                        <li><a href="#">Concert</a></li>
+                        <li><a href="#">Birthday</a></li>
+                        <li><a href="#">Lounge</a></li>
+                        <li><a href="#">Gymnasium</a></li>
+                        <li><a href="#">Wedding</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Explore</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About Neonspace</a></li>
+                        <li><a href="#">About Neospace for Events</a></li>
+                        <li><a href="#">Giving Back</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Info</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shopping Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-heading">Follow</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">X</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <p class="footer-copyright">© Neon Space S.r.l. P.IVA IT0476784563</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
