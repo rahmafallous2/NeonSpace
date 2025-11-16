@@ -12,17 +12,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Navbar background change on scroll
-window.addEventListener('scroll', function() {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        navbar.style.background = 'rgba(0, 0, 0, 0.95)';
-    } else {
-        navbar.style.background = 'rgba(0, 0, 0, 0.8)';
-    }
-});
-
-// Add hover effects to product cards
+// Product card hover effects
 const productCards = document.querySelectorAll('.product-card');
 productCards.forEach(card => {
     card.addEventListener('mouseenter', function() {
@@ -40,7 +30,7 @@ collectionItems.forEach(item => {
     item.addEventListener('click', function() {
         const category = this.textContent.trim();
         console.log(`Selected category: ${category}`);
-        // You can add navigation or modal functionality here
+        
     });
 });
 
@@ -49,7 +39,6 @@ const shopNowBtn = document.querySelector('.btn-hero');
 if (shopNowBtn) {
     shopNowBtn.addEventListener('click', function() {
         console.log('Shop Now clicked');
-        // Navigate to products section
         document.querySelector('#products').scrollIntoView({
             behavior: 'smooth'
         });
